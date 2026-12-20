@@ -1,0 +1,16 @@
+build/
+cmake-build-*/
+*.o
+*.so
+*.so.*
+*.a
+*.bin
+*.gguf
+*.log
+*.json
+!benchmarks/*.json
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
